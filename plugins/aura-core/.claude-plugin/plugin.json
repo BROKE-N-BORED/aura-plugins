@@ -1,0 +1,12 @@
+{
+  "name": "aura-core",
+  "version": "1.0.0",
+  "description": "Aura's core plugin — skills and commands curated by Aura.",
+  "author": {
+    "name": "Aura",
+    "email": "broke.n.bored.studio@gmail.com",
+    "url": "https://github.com/BROKE-N-BORED"
+  },
+  "license": "MIT",
+  "keywords": ["aura", "assistant", "productivity"]
+}
