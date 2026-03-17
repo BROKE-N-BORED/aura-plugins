@@ -1,0 +1,12 @@
+{
+  "name": "lossless-context",
+  "version": "0.1.0",
+  "description": "Lossless Context Management (LCM) for Claude Code — persists every message to SQLite, compresses old context into a DAG of summaries via Groq, and proactively recalls relevant history.",
+  "author": {
+    "name": "XPRNC",
+    "email": "broke.n.bored.studio@gmail.com"
+  },
+  "homepage": "https://github.com/BROKE-N-BORED/aura-plugins",
+  "license": "MIT",
+  "keywords": ["context", "memory", "lcm", "dag", "summarization", "groq"]
+}

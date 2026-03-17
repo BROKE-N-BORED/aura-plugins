@@ -1,0 +1,32 @@
+{
+  "name": "aura-marketplace",
+  "owner": {
+    "name": "BROKE-N-BORED",
+    "email": ""
+  },
+  "metadata": {
+    "version": "1.0.0",
+    "description": "Personal Claude Code plugin marketplace for Aura"
+  },
+  "plugins": [
+    {
+      "name": "aura-core",
+      "version": "1.0.0",
+      "description": "Core skills and commands curated by Aura",
+      "author": {
+        "name": "BROKE-N-BORED"
+      },
+      "source": "./plugins/aura-core"
+    },
+    {
+      "name": "lossless-context",
+      "version": "0.1.0",
+      "description": "Lossless Context Management (LCM) — persists every message to SQLite, compresses old context into a DAG via Groq, proactively recalls relevant history across sessions.",
+      "author": {
+        "name": "XPRNC",
+        "email": "broke.n.bored.studio@gmail.com"
+      },
+      "source": "./plugins/lossless-context"
+    }
+  ]
+}
