@@ -27,6 +27,15 @@
         "email": "broke.n.bored.studio@gmail.com"
       },
       "source": "./plugins/lossless-context"
+    },
+    {
+      "name": "gitnexus",
+      "version": "1.3.6",
+      "description": "Code intelligence powered by a knowledge graph — augments searches with graph context, traces call chains, blast radius analysis, and more. Ported from abhigyanpatwari/GitNexus.",
+      "author": {
+        "name": "GitNexus / XPRNC port"
+      },
+      "source": "./plugins/gitnexus"
     }
   ]
 }
